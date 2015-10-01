@@ -1,22 +1,24 @@
 # MachOTool
-# What's New?
+***
+
+## What's New?
 * MachOTool is still very early in its development. Until further notice, consider this a developmental preview.
 * It should handle most Mac OS X binary correctly.
 * Feel free to give it a try! If it cannot handle your binaries, it would be great if you send me a copy of the binary.
 
-# Known Issues
+## Known Issues
 * Still seeing issues in parsing iOS executable.
 * There is some performance issues (both in terms of speed and memory consumption) for larger binaries.
 * No relocation / binding information parsing yet.
 
-# What is it?
+## What is it?
 MachOTool provides 3 components:
 
 1. A Mach-O parsing library. Initial version provides parsing for the common Mach-O headers / structure. The long-term goal is to provide deep parsing and correlations of different parts of Mach-O binaries.
 2. A command-line tool very similar to otool, dyldinfo, nm.
 3. A GUI tool for interactive binary analysis.
 
-# Why?
+## Why?
 
 There are already a variety of tools / libraries that do very similar. So, why yet another tool? First, I like to create a tool that is cross-platform. macholib is quite close to what I want. But I like to have deeper parsing, structural validation and presentation of all fields and a GUI tool.
 
