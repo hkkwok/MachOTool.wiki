@@ -2,25 +2,21 @@
 ***
 
 ## Latest
-* MachOTool is still very early in its development. Until further notice, consider this a developmental preview.
-* It should handle most Mac OS X binaries correctly.
+* MachOTool should be usable now. Its features should be comparable to the most commonly used features in otool, nm, dyldinfo. But more feature will be coming.
+* It should handle most Mac OS X and iOS binaries correctly.
 * Feel free to give it a try! If it cannot handle your binaries, it would be great if you send me a copy of the binary.
 
 ## Known Issues
-* Still seeing issues in parsing iOS executable.
-* There is some performance issues (both in terms of speed and memory consumption) for larger binaries.
-* No relocation / binding information parsing yet
-* Indices of header not reset after opening a new file.
+* Binaries from Apple App Store have their text section encrypted and cannot be parsed. But it tries and crashes. [iOS]
+* No relocation / binding information parsing yet. [iOS, MacOS]
 
-## Features
-MachOTool provides 3 components:
-
-1. A Mach-O parsing library. Initial version provides parsing for the common Mach-O headers / structure. The long-term goal is to provide deep parsing and correlations of different parts of Mach-O binaries.
-2. A command-line tool very similar to otool, dyldinfo, and nm.
-3. A GUI tool for interactive binary analysis.
+## Upcoming Features
+* Parsing of relocation / binding information and correlation with symbols.
+* More CLI commands for fining control of display information.
+* Progress indicator in GUI mode when parsing / filtering.
+* Need more unit tests various types of binaries. (E.g. libraries)
 
 ## Motivations
-
 There are already a variety of tools / libraries that have very similar functionalities. So, why yet another tool? First, I like to create a tool that is cross-platform. macholib is quite close to what I want. But I like to have deeper parsing, structural validation and presentation of all fields and a GUI tool.
 
 The idea of MachOTool came to me during one of my previous jobs that involved some very low-level system programming on iOS. Suppose I want the answer to the following question: "What new system call is made in sqlite3_open() in iOS 7 that is not made in iOS 6?" With a combination of stepping code in lldb, and reading lots ARM assembly, I figured out the answer. (I do not have the comprehensive list. But one of them is dlsym().)
