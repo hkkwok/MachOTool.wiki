@@ -1,5 +1,5 @@
 ## Latest
-* Oct 23, 2015
+* **Oct 23, 2015**
   * MachOTool should be usable now. Its features should be comparable to the most commonly used features in otool, nm, dyldinfo. But more feature will be coming soon.
   * It should handle most Mac OS X and iOS binaries correctly.
   * Feel free to give it a try! If it cannot handle your binaries, it would be great if you send me a copy of the binary.
@@ -7,15 +7,17 @@
 
 ***
 ## Known Issues
-* Binaries from Apple App Store have their text section encrypted and cannot be parsed. But it tries and crashes. [iOS]
-* No relocation / binding information parsing yet. [iOS, MacOS]
+1. Binaries from Apple App Store have their text section encrypted and cannot be parsed. But it tries and crashes. [iOS]
+2. No relocation / binding information parsing yet. [iOS, MacOS]
+3. Erratic column resizing behavior in some tables. [UI]
+4. Scrolling beyond the top or bottom of tables results in some flickering. [UI]
 
 ***
 ## Upcoming Features
-* Parsing of relocation / binding information and correlation with symbols.
-* More CLI commands for finer control of displaying various information.
-* Progress indicator in GUI mode when parsing / filtering.
-* Need more unit tests various types of binaries. (E.g. libraries)
+1. Parsing of relocation / binding information and correlation with symbols.
+2. More CLI commands for finer control of displaying various information.
+3. Progress indicator in GUI mode when parsing / filtering.
+4. Need more unit tests various types of binaries. (E.g. libraries)
 
 ***
 ## Motivations
