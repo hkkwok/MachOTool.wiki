@@ -1,21 +1,23 @@
-# MachOTool
-***
-
 ## Latest
-* MachOTool should be usable now. Its features should be comparable to the most commonly used features in otool, nm, dyldinfo. But more feature will be coming.
-* It should handle most Mac OS X and iOS binaries correctly.
-* Feel free to give it a try! If it cannot handle your binaries, it would be great if you send me a copy of the binary.
+* Oct 23, 2015
+  * MachOTool should be usable now. Its features should be comparable to the most commonly used features in otool, nm, dyldinfo. But more feature will be coming soon.
+  * It should handle most Mac OS X and iOS binaries correctly.
+  * Feel free to give it a try! If it cannot handle your binaries, it would be great if you send me a copy of the binary.
 
+
+***
 ## Known Issues
 * Binaries from Apple App Store have their text section encrypted and cannot be parsed. But it tries and crashes. [iOS]
 * No relocation / binding information parsing yet. [iOS, MacOS]
 
+***
 ## Upcoming Features
 * Parsing of relocation / binding information and correlation with symbols.
-* More CLI commands for fining control of display information.
+* More CLI commands for finer control of displaying various information.
 * Progress indicator in GUI mode when parsing / filtering.
 * Need more unit tests various types of binaries. (E.g. libraries)
 
+***
 ## Motivations
 There are already a variety of tools / libraries that have very similar functionalities. So, why yet another tool? First, I like to create a tool that is cross-platform. macholib is quite close to what I want. But I like to have deeper parsing, structural validation and presentation of all fields and a GUI tool.
 
