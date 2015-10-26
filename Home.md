@@ -7,10 +7,9 @@
 
 ***
 ## Known Issues
-1. Binaries from Apple App Store have their text section encrypted and cannot be parsed. But it tries and crashes. [iOS]
-2. No relocation / binding information parsing yet. [iOS, MacOS]
-3. Erratic column resizing behavior in some tables. [UI]
-4. Scrolling beyond the top or bottom of tables results in some flickering. [UI]
+1. No relocation / binding information parsing yet. [iOS, MacOS]
+2. Erratic column resizing behavior in some tables. [UI]
+3. Scrolling beyond the top or bottom of tables results in some flickering. [UI]
 
 ***
 ## Upcoming Features
